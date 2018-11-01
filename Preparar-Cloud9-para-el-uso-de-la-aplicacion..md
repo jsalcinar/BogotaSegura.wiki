@@ -56,6 +56,16 @@ El workspace se creara, y el projecto quedara clonado ahi mismo. Queda actualiza
    >   create role bogota with superuser login password 'segura';
 
    Deberia de salir CREATE ROLE tal cual, eso indica que el comando se ejecuto satisfactoriamente.
+   
+   Otra forma de crear el rol es con los siguientes comandos:
+   > sudo -u postgres createuser bogota -s
+
+   > sudo -u postgres psql
+
+   > \password bogota
+
+   Luego pedira la contraseña, ingresamos bogota, y luego confirmamos.
+
    Para salir del shell escribir "\q" sin las comillas.
    
    Postgresql normalmente espera un usuario igual al del usuario del pc, para cambiar esto ejecutamos:
